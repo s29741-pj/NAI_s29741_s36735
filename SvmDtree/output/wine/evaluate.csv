@@ -1,0 +1,24 @@
+model,parameters,cv_accuracy,cv_accuracy_std,selected
+Decision Tree,"{'criterion': 'gini', 'max_depth': 3}",0.5224116161616162,0.008961533817284316,True
+Decision Tree,"{'criterion': 'gini', 'max_depth': 5}",0.5119949494949495,0.0070158177938424654,False
+Decision Tree,"{'criterion': 'gini', 'max_depth': 8}",0.49747474747474746,0.01116014490509074,False
+Decision Tree,"{'criterion': 'gini', 'max_depth': 12}",0.4532828282828283,0.01131971027590977,False
+Decision Tree,"{'criterion': 'gini', 'max_depth': None}",0.4406565656565657,0.005699327678430505,False
+Decision Tree,"{'criterion': 'entropy', 'max_depth': 3}",0.5082070707070706,0.005148202787342208,False
+Decision Tree,"{'criterion': 'entropy', 'max_depth': 5}",0.5170454545454545,0.0074564468503899965,False
+Decision Tree,"{'criterion': 'entropy', 'max_depth': 8}",0.5031565656565656,0.00624968114685079,False
+Decision Tree,"{'criterion': 'entropy', 'max_depth': 12}",0.46401515151515155,0.010228441758850789,False
+Decision Tree,"{'criterion': 'entropy', 'max_depth': None}",0.4371843434343434,0.014031635587684905,False
+SVM,"{'kernel': 'linear', 'C': 1}",0.5268308080808081,0.01213534266839717,False
+SVM,"{'kernel': 'poly', 'C': 1, 'degree': 2, 'gamma': 'scale', 'coef0': 1.0}",0.5505050505050505,0.011398655356860975,False
+SVM,"{'kernel': 'poly', 'C': 1, 'degree': 3, 'gamma': 'scale', 'coef0': 1.0}",0.5441919191919192,0.01158076788373999,False
+SVM,"{'kernel': 'poly', 'C': 1, 'degree': 4, 'gamma': 'scale', 'coef0': 1.0}",0.5271464646464646,0.015197478683346876,False
+SVM,"{'kernel': 'rbf', 'C': 0.1, 'gamma': 'scale'}",0.5224116161616162,0.009667545979238358,False
+SVM,"{'kernel': 'rbf', 'C': 1, 'gamma': 'scale'}",0.5596590909090909,0.0066062025051945574,True
+SVM,"{'kernel': 'rbf', 'C': 10, 'gamma': 'scale'}",0.5369318181818182,0.020147693683374903,False
+SVM,"{'kernel': 'rbf', 'C': 100, 'gamma': 'scale'}",0.49210858585858586,0.022533545830271152,False
+SVM,"{'kernel': 'rbf', 'C': 1, 'gamma': 0.01}",0.5258838383838383,0.004258439887383838,False
+SVM,"{'kernel': 'rbf', 'C': 1, 'gamma': 0.1}",0.5571338383838383,0.007509707861976237,False
+SVM,"{'kernel': 'rbf', 'C': 1, 'gamma': 1}",0.5284090909090909,0.016144838197657108,False
+SVM,"{'kernel': 'rbf', 'C': 10, 'gamma': 0.1}",0.5325126262626263,0.02273165642347074,False
+SVM,"{'kernel': 'sigmoid', 'C': 1, 'gamma': 'scale', 'coef0': 0.0}",0.44633838383838387,0.01213534266839716,False

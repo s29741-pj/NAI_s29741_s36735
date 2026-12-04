@@ -1,0 +1,65 @@
+[wine] removed 937 exact duplicate rows (4898 -> 3961)
+
+##### wine (https://archive.ics.uci.edu/dataset/186/wine+quality) #####
+Training split: 3168 observations, classes: {3: 16, 4: 122, 5: 940, 6: 1430, 7: 551, 8: 105, 9: 4}
+3-fold CV accuracy on the training split:
+        model                                                              parameters  cv_accuracy  cv_accuracy_std  selected
+Decision Tree                                   {'criterion': 'gini', 'max_depth': 3}       0.5224           0.0090      True
+Decision Tree                                   {'criterion': 'gini', 'max_depth': 5}       0.5120           0.0070     False
+Decision Tree                                   {'criterion': 'gini', 'max_depth': 8}       0.4975           0.0112     False
+Decision Tree                                  {'criterion': 'gini', 'max_depth': 12}       0.4533           0.0113     False
+Decision Tree                                {'criterion': 'gini', 'max_depth': None}       0.4407           0.0057     False
+Decision Tree                                {'criterion': 'entropy', 'max_depth': 3}       0.5082           0.0051     False
+Decision Tree                                {'criterion': 'entropy', 'max_depth': 5}       0.5170           0.0075     False
+Decision Tree                                {'criterion': 'entropy', 'max_depth': 8}       0.5032           0.0062     False
+Decision Tree                               {'criterion': 'entropy', 'max_depth': 12}       0.4640           0.0102     False
+Decision Tree                             {'criterion': 'entropy', 'max_depth': None}       0.4372           0.0140     False
+          SVM                                            {'kernel': 'linear', 'C': 1}       0.5268           0.0121     False
+          SVM {'kernel': 'poly', 'C': 1, 'degree': 2, 'gamma': 'scale', 'coef0': 1.0}       0.5505           0.0114     False
+          SVM {'kernel': 'poly', 'C': 1, 'degree': 3, 'gamma': 'scale', 'coef0': 1.0}       0.5442           0.0116     False
+          SVM {'kernel': 'poly', 'C': 1, 'degree': 4, 'gamma': 'scale', 'coef0': 1.0}       0.5271           0.0152     False
+          SVM                           {'kernel': 'rbf', 'C': 0.1, 'gamma': 'scale'}       0.5224           0.0097     False
+          SVM                             {'kernel': 'rbf', 'C': 1, 'gamma': 'scale'}       0.5597           0.0066      True
+          SVM                            {'kernel': 'rbf', 'C': 10, 'gamma': 'scale'}       0.5369           0.0201     False
+          SVM                           {'kernel': 'rbf', 'C': 100, 'gamma': 'scale'}       0.4921           0.0225     False
+          SVM                                {'kernel': 'rbf', 'C': 1, 'gamma': 0.01}       0.5259           0.0043     False
+          SVM                                 {'kernel': 'rbf', 'C': 1, 'gamma': 0.1}       0.5571           0.0075     False
+          SVM                                   {'kernel': 'rbf', 'C': 1, 'gamma': 1}       0.5284           0.0161     False
+          SVM                                {'kernel': 'rbf', 'C': 10, 'gamma': 0.1}       0.5325           0.0227     False
+          SVM           {'kernel': 'sigmoid', 'C': 1, 'gamma': 'scale', 'coef0': 0.0}       0.4463           0.0121     False
+
+Selected Decision Tree: {'criterion': 'gini', 'max_depth': 3}
+Selected SVM: {'kernel': 'rbf', 'C': 1, 'gamma': 'scale'}
+MODEL_CONFIGS in classifier.py matches the selections.
+
+##### raisin (https://archive.ics.uci.edu/dataset/850/raisin) #####
+Training split: 720 observations, classes: {'Besni': 360, 'Kecimen': 360}
+3-fold CV accuracy on the training split:
+        model                                                              parameters  cv_accuracy  cv_accuracy_std  selected
+Decision Tree                                   {'criterion': 'gini', 'max_depth': 3}       0.8514           0.0109      True
+Decision Tree                                   {'criterion': 'gini', 'max_depth': 5}       0.8361           0.0119     False
+Decision Tree                                   {'criterion': 'gini', 'max_depth': 8}       0.8319           0.0187     False
+Decision Tree                                  {'criterion': 'gini', 'max_depth': 12}       0.8097           0.0153     False
+Decision Tree                                {'criterion': 'gini', 'max_depth': None}       0.8069           0.0020     False
+Decision Tree                                {'criterion': 'entropy', 'max_depth': 3}       0.8319           0.0129     False
+Decision Tree                                {'criterion': 'entropy', 'max_depth': 5}       0.8375           0.0189     False
+Decision Tree                                {'criterion': 'entropy', 'max_depth': 8}       0.8375           0.0245     False
+Decision Tree                               {'criterion': 'entropy', 'max_depth': 12}       0.8389           0.0039     False
+Decision Tree                             {'criterion': 'entropy', 'max_depth': None}       0.8208           0.0068     False
+          SVM                                            {'kernel': 'linear', 'C': 1}       0.8569           0.0109     False
+          SVM {'kernel': 'poly', 'C': 1, 'degree': 2, 'gamma': 'scale', 'coef0': 1.0}       0.8583           0.0102     False
+          SVM {'kernel': 'poly', 'C': 1, 'degree': 3, 'gamma': 'scale', 'coef0': 1.0}       0.8528           0.0098     False
+          SVM {'kernel': 'poly', 'C': 1, 'degree': 4, 'gamma': 'scale', 'coef0': 1.0}       0.8542           0.0090     False
+          SVM                           {'kernel': 'rbf', 'C': 0.1, 'gamma': 'scale'}       0.8681           0.0109      True
+          SVM                             {'kernel': 'rbf', 'C': 1, 'gamma': 'scale'}       0.8653           0.0119     False
+          SVM                            {'kernel': 'rbf', 'C': 10, 'gamma': 'scale'}       0.8611           0.0104     False
+          SVM                           {'kernel': 'rbf', 'C': 100, 'gamma': 'scale'}       0.8542           0.0118     False
+          SVM                                {'kernel': 'rbf', 'C': 1, 'gamma': 0.01}       0.8667           0.0148     False
+          SVM                                 {'kernel': 'rbf', 'C': 1, 'gamma': 0.1}       0.8667           0.0123     False
+          SVM                                   {'kernel': 'rbf', 'C': 1, 'gamma': 1}       0.8528           0.0020     False
+          SVM                                {'kernel': 'rbf', 'C': 10, 'gamma': 0.1}       0.8639           0.0052     False
+          SVM           {'kernel': 'sigmoid', 'C': 1, 'gamma': 'scale', 'coef0': 0.0}       0.8153           0.0464     False
+
+Selected Decision Tree: {'criterion': 'gini', 'max_depth': 3}
+Selected SVM: {'kernel': 'rbf', 'C': 0.1, 'gamma': 'scale'}
+MODEL_CONFIGS in classifier.py matches the selections.

@@ -1,0 +1,65 @@
+[wine] removed 937 exact duplicate rows (4898 -> 3961)
+
+##### wine (https://archive.ics.uci.edu/dataset/186/wine+quality) #####
+Train: 3168 observations, test: 793 observations
+
+Test accuracy:
+                         model                                      config  test_accuracy
+Most frequent class (baseline)                      strategy=most_frequent         0.4515
+                 Decision Tree       {'criterion': 'gini', 'max_depth': 3}         0.5120
+                           SVM {'kernel': 'rbf', 'C': 1, 'gamma': 'scale'}         0.5536
+
+Confusion matrix - Decision Tree (rows: true class, columns: predicted class):
+   3  4    5    6   7  8  9
+3  0  0    2    2   0  0  0
+4  0  0   20   10   1  0  0
+5  0  0  147   85   3  0  0
+6  0  0  105  232  21  0  0
+7  0  0    5  106  27  0  0
+8  0  0    1   22   3  0  0
+9  0  0    0    0   1  0  0
+
+Confusion matrix - SVM (rows: true class, columns: predicted class):
+   3  4    5    6   7  8  9
+3  0  0    2    2   0  0  0
+4  0  2   20    9   0  0  0
+5  0  3  135   96   1  0  0
+6  0  0   69  274  15  0  0
+7  0  0    2  108  28  0  0
+8  0  0    0   20   6  0  0
+9  0  0    0    0   1  0  0
+
+First 5 test observations (true class vs. predictions):
+ true  tree  svm
+    6     6    6
+    7     7    6
+    5     5    5
+    7     6    7
+    5     5    5
+
+##### raisin (https://archive.ics.uci.edu/dataset/850/raisin) #####
+Train: 720 observations, test: 180 observations
+
+Test accuracy:
+                         model                                        config  test_accuracy
+Most frequent class (baseline)                        strategy=most_frequent         0.5000
+                 Decision Tree         {'criterion': 'gini', 'max_depth': 3}         0.8722
+                           SVM {'kernel': 'rbf', 'C': 0.1, 'gamma': 'scale'}         0.8722
+
+Confusion matrix - Decision Tree (rows: true class, columns: predicted class):
+         Besni  Kecimen
+Besni       73       17
+Kecimen      6       84
+
+Confusion matrix - SVM (rows: true class, columns: predicted class):
+         Besni  Kecimen
+Besni       72       18
+Kecimen      5       85
+
+First 5 test observations (true class vs. predictions):
+   true    tree     svm
+  Besni Kecimen Kecimen
+  Besni   Besni   Besni
+  Besni   Besni   Besni
+Kecimen Kecimen Kecimen
+  Besni   Besni   Besni

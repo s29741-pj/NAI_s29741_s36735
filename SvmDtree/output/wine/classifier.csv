@@ -1,0 +1,4 @@
+model,config,test_accuracy
+Most frequent class (baseline),strategy=most_frequent,0.4514501891551072
+Decision Tree,"{'criterion': 'gini', 'max_depth': 3}",0.5119798234552333
+SVM,"{'kernel': 'rbf', 'C': 1, 'gamma': 'scale'}",0.5535939470365699

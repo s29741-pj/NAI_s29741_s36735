@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+*.pyc
+old/
+README_INTERNAL.md
